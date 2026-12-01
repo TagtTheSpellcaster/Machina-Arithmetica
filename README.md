@@ -22,7 +22,7 @@ Tipi di macchina emulati: Pascalina scientifica (decimale), contabile (livres, s
 
 ## Uso
 
-Aprire `machina-arithmetica.html` in un browser moderno. Non servono server, rete o installazioni: font, stili e script sono incorporati nel file, che può essere letto e modificato con un normale editor di testo. Può anche essere pubblicato così com'è, per esempio con GitHub Pages.
+Aprire `index.html` in un browser moderno. Non servono server, rete o installazioni: font, stili e script sono incorporati nel file, che può essere letto e modificato con un normale editor di testo. Può anche essere pubblicato così com'è, per esempio con GitHub Pages.
 
 ## Note sui contenuti
 
