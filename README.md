@@ -1,5 +1,11 @@
 # Machina Arithmetica
 
+[![Licenza codice: GPL v3](https://img.shields.io/badge/licenza%20codice-GPL%20v3-blue)](https://www.gnu.org/licenses/gpl-3.0.html)
+[![Licenza contenuti: CC BY-SA 4.0](https://img.shields.io/badge/licenza%20contenuti-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/deed.it)
+[![Lingua: italiano](https://img.shields.io/badge/lingua-italiano-informational)](#)
+[![HTML5, CSS e JavaScript](https://img.shields.io/badge/HTML5%20%C2%B7%20CSS%20%C2%B7%20JavaScript-senza%20dipendenze-brightgreen)](#struttura)
+![Version](https://img.shields.io/badge/version-1.0-blue)
+
 Emulatore didattico della **Pascalina** e dei suoi discendenti, in un unico file HTML autosufficiente.
 Parte della serie **OFFICINA DEGLI ENIGMI** – Machina N° 016 – VERSIONE 1.0.
 
