@@ -55,4 +55,6 @@ Copyright © 2026 Alessandro Valli.
 
 I font **Cinzel** e **Cormorant Garamond**, incorporati nel file, sono distribuiti con licenza SIL Open Font License 1.1 (pacchetti `@fontsource/cinzel` e `@fontsource/cormorant-garamond`).
 
+---
+
 OFFICINA DEGLI ENIGMI · Machina N° 016 · VERSIONE 1.0
